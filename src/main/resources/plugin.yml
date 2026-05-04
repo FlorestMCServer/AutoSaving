@@ -1,0 +1,8 @@
+name: AutoSaving
+version: '1.0'
+main: ru.florestdev.autoSaving.AutoSaving
+api-version: '1.21'
+prefix: AUTOSAVING
+load: STARTUP
+authors: [ FlorestDev ]
+description: Private FlorestMC's plugin on autosaving of map.
